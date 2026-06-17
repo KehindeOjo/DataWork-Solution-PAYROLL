@@ -12,8 +12,7 @@ Two versions were developed:
 
 | Version | Organisation | Currency | Staff Count |
 |---------|-------------|----------|-------------|
-| Production | West African College of Physicians (WACP) | ₦ NGN | 22 staff |
-| Portfolio Demo | NovaTech Solutions Inc. (fictional) | $ USD | 50 staff |
+| Production | NovaTech Solutions Inc.  | $ USD | 50 staff |
 
 ---
 
@@ -203,20 +202,17 @@ Net Pay           = Gross Monthly Pay − Total Deduction
 
 ## 📸 Screenshots
 
-### Payslip Viewer
-![Screenshots](./Screenshots/AFTER.png)
-
-### Payslip Viewer
-![Screenshots](./Screenshots/AFTER.png)
-
 ### Payroll Master
 ![Screenshots](./Screenshots/Payroll%20Master%20Screenshot.jpg)
 
+### Payslip Viewer
+![Screenshots](./Screenshots/BEFORE.png)
+
+### Payslip Viewer
+![Screenshots](./Screenshots/AFTER.png)
+
 ### Exported PDF Output
 ![Screenshots](./Screenshots/PDF%20Output%20Screenshot.jpg)
-
-### Process workflow
-![Screenshots](./Screenshots/DataWorks%20Solutions%20-%20Payroll.mp4)
 
 ---
 
